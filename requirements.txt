@@ -1,0 +1,10 @@
+# Deepfake audio detection - dependencies
+# Install with: pip install -r requirements.txt
+numpy
+scipy
+librosa
+soundfile
+torch
+matplotlib
+tqdm
+streamlit
